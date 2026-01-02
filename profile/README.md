@@ -12,7 +12,7 @@
 
 **Models rot.** Quantization errors, silent degradation, and "drift" can destroy your AI product's reliability overnight. You need a smoke detector.
 
-**NerfStatus** is the buyer's guide for AI models—a scientifically grounded suite of probes to detect when a model is losing its edge.
+**NerfStatus** is the a scientifically grounded suite of probes to detect when a model is losing its edge.
 
 ---
 
@@ -22,7 +22,7 @@
 | :--- | :--- |
 | **[nerfprobe](https://github.com/nerfstatus/nerfprobe)** | **The Python Library**. `pip install nerfprobe`. 17 research-backed instruments (Math, Code, JSON, Style, Fact). |
 | **[nerfstatus-core](https://github.com/nerfstatus/nerfstatus-core)** | **Shared Logic**. Core scoring algorithms and probe definitions. |
-| **[dashboard](https://github.com/nerfstatus/dashboard)** | **Real-time Monitoring**. Visualization of model health over time. |
+| **[hf-space](https://huggingface.co/spaces/skew202/nerfstatus-hf-monitor)** | **HuggingFace NerfStatus**. Inference Quality Monitor. |
 
 ---
 
