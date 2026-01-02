@@ -21,7 +21,7 @@
 | Component | Description |
 | :--- | :--- |
 | **[nerfprobe](https://github.com/nerfstatus/nerfprobe)** | **The Python Library**. `pip install nerfprobe`. 17 research-backed instruments (Math, Code, JSON, Style, Fact). |
-| **[nerfstatus-core](https://github.com/nerfstatus/nerfstatus-core)** | **Shared Logic**. Core scoring algorithms and probe definitions. |
+| **[nerfstatus-core](https://github.com/nerfstatus/nerfprobe-core)** | **Shared Logic**. Core scoring algorithms and probe definitions. |
 | **[hf-space](https://huggingface.co/spaces/skew202/nerfstatus-hf-monitor)** | **HuggingFace NerfStatus**. Inference Quality Monitor. |
 
 ---
